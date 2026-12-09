@@ -17,4 +17,9 @@ state_checkstand_two = function () {
 	y += move2 * vsp;
 }
 
-state = state_checkstand_one;
+state_idle = function () {
+	//Do nothing
+	sprite_index = sSkeleton_Left;
+}
+
+state = state_idle;
