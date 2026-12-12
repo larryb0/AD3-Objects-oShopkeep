@@ -5,7 +5,7 @@ money = 0;
 //minigame_live = false;
 //minigame_over = false;
 minigame = {
-	live : true,
+	live : false,
 	over : false
 }
 alarm_live = false;
