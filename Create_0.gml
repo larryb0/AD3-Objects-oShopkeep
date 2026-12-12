@@ -1,6 +1,8 @@
 image_speed = RATE.STOP;
 alarm[0] = game_get_speed(gamespeed_fps) * 1;
 requestor_id = 0;
+money = 0;
+
 state_checkstand_one = function () {
 	move = 1;
 	move2 = move;
